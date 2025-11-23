@@ -1,0 +1,1 @@
+CREATE TABLE urls(id SERIAL PRIMARY KEY,long_url TEXT,short_code VARCHAR(8) UNIQUE,clicks INT DEFAULT 0);
